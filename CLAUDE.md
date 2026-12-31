@@ -48,8 +48,10 @@ hugo --gc --minify     # zelfde commando als Netlify (netlify.toml)
     `static/`; `icon-512.png` is ook de `u-logo` in de h-card.
   - `assets/css/custom.css` — logohoogte en compactere header op mobiel.
   - `_partials/extend/head.html` — SimpleAnalytics (`params.SimpleAnalytics.enabled`).
-  - `_partials/extend/home-before.html` — h-card op de homepage, vóór de posts.
-  - `_partials/extend/footer.html` — h-card (overige pagina's), SimpleAnalytics-badge en IndieWeb Webring.
+  - `_partials/extend/footer.html` — h-card, SimpleAnalytics-badge en IndieWeb Webring.
+  - `_partials/head/hcard.html` — volledige h-card, enkel op `/about/`.
+  - `_partials/head/hcard-compact.html` — compacte h-card op de andere pagina's; `u-url` +
+    `u-uid` zorgen dat parsers ze verkiezen boven de auteurs-h-cards van de posts.
 - Eigen overrides en waarom ze bestaan:
   - `_partials/head/favicons.html` — SVG-favicon en `apple-touch-icon`.
   - `_partials/post-info.html` — `p-category` (microformats).
