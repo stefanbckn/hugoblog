@@ -13,11 +13,12 @@ tags:
   - Nierkanker
 ---
 Vier keer door de CT-scan, één keer naar Selhurst Park en 38 boeken uit. 2026 in cijfers.
+
 ### Elke drie maand prijs
 
 In januari werd ik [voor drie maanden goedgekeurd](/posts/voordriemaandengoedgekeurd/). Daarna begon het aftellen gewoon opnieuw: scan, F5-toets, consultatie. Vier keer in totaal, de laatste [in november](/notes/2026/11/17/wachten-op-het-resultaat-episode-32124543/).
 
-Telkend goedgekeurd dus het tempo mag omlaag. Nog maar 2x per jaar onder de CT-scan en op controle!
+Telkens goedgekeurd dus het tempo mag omlaag. Nog maar 2x per jaar onder de CT-scan en op controle!
 
 ### Woohoow
 
