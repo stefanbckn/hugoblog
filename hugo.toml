@@ -93,3 +93,17 @@ home = ['html', 'rss', 'notes']
 [OutputFormats.notes]
 	mediaType = "application/rss+xml"
 	basename = "notes"
+
+# "Read next": Hugo's standaardwaarden, maar tags zonder onderscheid tussen hoofdletters en kleine letters
+[related]
+threshold = 80
+[[related.indices]]
+name = "keywords"
+weight = 100
+[[related.indices]]
+name = "date"
+weight = 10
+[[related.indices]]
+name = "tags"
+weight = 80
+toLower = true
