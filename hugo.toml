@@ -1,5 +1,5 @@
 baseURL = 'https://bckn.be/'
-languageCode = 'nl-BE'
+locale = 'nl-BE'
 title = 'BCKN'
 theme = "hugo-theme-anubis2"
 enableEmoji = true

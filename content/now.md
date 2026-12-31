@@ -1,13 +1,29 @@
 +++
 title = 'Now'
 date = '2026-04-16T16:25:23'
-lastmod = '2026-09-24T12:50:23'
+lastmod = '2026-12-31T12:50:23'
 toc = 'true'
 +++
 
 Dit is een [now pagina](https://nownownow.com/about), en als je een eigen website hebt, [dan moet jij er ook een maken](https://nownownow.com/about).<br />
-Geïnspireerd door Derek Sievers zijn [nownownow.com](nownownow.com-) project.
+Geïnspireerd door Derek Sivers zijn [nownownow.com](nownownow.com) project.
 
+## Voetbal
+Sinds kort heb ik een nieuw certificaat: ik ben geslaagd voor de opleiding Keepertrainer Jeugd van Voetbal Vlaanderen. Dit najaar volgde ik daarvoor les bij KV Mechelen. Voor de stage moest ik mijn eigen trainingen filmen.
+
+Na de winterstop neem ik ook de U12 van K. Boechoutse V.V. over. Op woensdag sta ik met de ploeg op het veld, op vrijdag blijf ik mijn keepers trainen.
+
+## Coach Krijtlijn
+
+Voor mezelf heb ik [Coach Krijtlijn](https://coach.bckn.be) gebouwd, een website om snel voetbaltrainingen op te stellen en wedstrijden te begeleiden.<br />
+Wat je er onder andere mee kan:
+- Trainingen plannen, met tekeningen en foto's bij de oefeningen
+- De training op het veld volgen met een klok
+- Je wedstrijdselectie maken
+- Automatisch een wisselschema laten opstellen, zodat iedereen eerlijk speeltijd krijgt
+- Per speler de speeltijd en posities bijhouden
+ 
+Met de U12 kan ik hem meteen elke week gebruiken.
 
 ## Zoek je school
 Momenteel bouw ik aan [Zoek je school](https://zoekjeschool.be). Daarmee zoek je middelbare scholen in Vlaanderen en Brussel op basis van je adres, het net en de studierichtingen. Er zitten meer dan 2.100 vestigingen en 572 studierichtingen in, allemaal uit de open data van Onderwijs en Vorming.<br />
@@ -20,36 +36,38 @@ Wat je er onder andere mee kan:
 
 Er is geen login, er wordt niets bewaard en er zijn geen advertenties. De code is open source (AGPL-3.0).
 
+
 ## Lezen
 Sinds dit jaar ben ik actief op de discord van The Global Book Nook. Hierdoor heb ik een paar challenges lopen waardoor ik meer en gevarieerder aan het lezen ben. Je kan mij volgen op [The StoryGraph](https://app.thestorygraph.com/profile/stefanbckn).
 
 **Vorige Maand**
 
-![StoryGraph Wrap Up Summary of the month August 2026](/img/storygraph-wrap-up-2026-8.png)
+⏳ Ik wacht geduldig op de stats voor 2026.
 
 **Currently Reading**
 
-- Een lied voor Achilles - Madeline Miller
+- Blauwbaard - Amélie Nothomb
 
 **De Challenges**
 
 - 26 in 2026 - 26/26 - 100% completed ✅
-- NoveList 2026 - 75% completed
-- The Global Book Nook's 2026 Bingo Challenge - 84% completed
+- NoveList 2026 - 100% completed ✅
+- The Global Book Nook's 2026 Bingo Challenge - 100% completed ✅
 
 **Reading Goals**
-- 30/30 books - 100% completed ✅
-- 8.799/10.000 pages - 88% completed
+- 38/30 books - 127% completed ✅
+- 11.101/10.000 pages - 111% completed ✅
 ## Gaming
 
 Aan het spelen:
 - Horizon Forbidden West
-- FC 26
-- Football Manager 2026
+- FC 2~~6~~7
+- ~~Football Manager 2026~~
+
 
 Op de verlanglijst:
 - Hollow Knight: Silksong
-- Ghost of Yotei
+- ~~Ghost of Yotei~~
 ## Werk
 Momenteel werk ik als Senior PAM Architect bij Cegeka. Daar ontwerp en bouw ik IAM/PAM-oplossingen met o.a. CyberArk en Delinea.
 
@@ -57,3 +75,4 @@ Momenteel werk ik als Senior PAM Architect bij Cegeka. Daar ontwerp en bouw ik I
 ## Vorige maanden
 - [April 2026](/now_april26)
 - [Mei 2026](/now_may26)
+- [September 2026](/now_sep26)
