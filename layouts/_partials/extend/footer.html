@@ -1,5 +1,10 @@
 {{ if not (or .Params.private (eq .Kind "404")) }}
-    {{ partial "head/hcard.html" . }}
+    {{- /* Volledige h-card enkel op /about/, elders de compacte. */}}
+    {{ if eq .RelPermalink "/about/" }}
+        {{ partial "head/hcard.html" . }}
+    {{ else }}
+        {{ partial "head/hcard-compact.html" . }}
+    {{ end }}
 {{ end }}
 
     <div>
