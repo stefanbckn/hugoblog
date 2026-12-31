@@ -1,12 +1,3 @@
-{{ if not (or .Params.private (eq .Kind "404")) }}
-    {{- /* Volledige h-card enkel op /about/, elders de compacte. */}}
-    {{ if eq .RelPermalink "/about/" }}
-        {{ partial "head/hcard.html" . }}
-    {{ else }}
-        {{ partial "head/hcard-compact.html" . }}
-    {{ end }}
-{{ end }}
-
     <div>
         <a href="https://dashboard.simpleanalytics.com/?utm_source=&utm_content=badge&affiliate=suqat" referrerpolicy="origin" target="_blank">
             <picture>

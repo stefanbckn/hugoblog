@@ -47,11 +47,10 @@ hugo --gc --minify     # zelfde commando als Netlify (netlify.toml)
     `--link-color`. Paden uit DejaVu Sans Mono Bold (vrije licentie; Menlo mag niet). Favicons in
     `static/`; `icon-512.png` is ook de `u-logo` in de h-card.
   - `assets/css/custom.css` — logohoogte en compactere header op mobiel.
-  - `_partials/extend/head.html` — SimpleAnalytics (`params.SimpleAnalytics.enabled`).
-  - `_partials/extend/footer.html` — h-card, SimpleAnalytics-badge en IndieWeb Webring.
-  - `_partials/head/hcard.html` — volledige h-card, enkel op `/about/`.
-  - `_partials/head/hcard-compact.html` — compacte h-card op de andere pagina's; `u-url` +
-    `u-uid` zorgen dat parsers ze verkiezen boven de auteurs-h-cards van de posts.
+  - `_partials/extend/head.html` — h-card (`head/hcard.html`) en SimpleAnalytics
+    (`params.SimpleAnalytics.enabled`). De h-card staat bewust in `<head>`: zo komt ze als eerste
+    in de pagina en kiezen parsers haar. Niet verplaatsen zonder met indiewebify.me te testen.
+  - `_partials/extend/footer.html` — SimpleAnalytics-badge en IndieWeb Webring.
 - Eigen overrides en waarom ze bestaan:
   - `_partials/head/favicons.html` — SVG-favicon en `apple-touch-icon`.
   - `_partials/post-info.html` — `p-category` (microformats).
