@@ -1,0 +1,3 @@
+{{ if and hugo.IsProduction site.Params.SimpleAnalytics.enabled }}
+    {{ partial "head/simple_analytics.html" . }}
+{{ end }}

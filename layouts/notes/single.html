@@ -19,7 +19,7 @@
                         }
                     </style>
                 {{ end }}
-                <h1 class="p-name post-title{{ if .Params.favorite }} favorite{{end}}{{ if .Params.draft }} draft{{end}}">{{ .Date.Format "02 Jan 2006 15:04" }}</h1>
+                <h1 class="p-name post-title{{ if .Params.favorite }} favorite{{end}}{{ if .Draft }} draft{{end}}">{{ .Date.Format "02 Jan 2006 15:04" }}</h1>
                 {{ partial "post-language-switcher.html" . }}
             </header>
             {{ partial "notes-info.html" . }}

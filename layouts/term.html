@@ -1,7 +1,12 @@
 {{ define "main" }}
-    <h1>{{ i18n .Data.Singular | humanize | markdownify }}: {{ .Title | markdownify }}</h1>
-    <div style="font-size: 0.75rem; color: var(--post-info-color)">
-        <a style="margin-top: 0px;" href="{{ (print .Data.Plural "/") | relLangURL }}">{{ i18n (printf "toAll%s" (.Data.Plural | humanize )) | humanize }}</a>
+    {{- $taxonomy := .Parent }}
+    {{- $taxName := i18n .Data.Singular | default (.Data.Singular | humanize) }}
+    <h1>{{ $taxName | humanize | markdownify }}: {{ .Title | markdownify }}</h1>
+    <div class="list-meta">
+        {{- $toAll := i18n (printf "toAll%s" (.Data.Plural | humanize)) }}
+        {{- with $taxonomy }}
+        <a href="{{ .RelPermalink }}">{{ $toAll | default .Title | humanize }}</a>
+        {{- end }}
     </div>
 
     {{/* bckn.be: gepagineerd zoals de homepage, en notes (zonder titel) als note-summary */}}
@@ -14,7 +19,6 @@
                 {{ partial "post-summary.html" . }}
             {{ end }}
         {{ end }}
-
         {{ partial "pagination.html" . }}
     </div>
 {{ end }}

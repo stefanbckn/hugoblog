@@ -10,7 +10,7 @@ hugo server            # lokaal op http://localhost:1313
 hugo --gc --minify     # zelfde commando als Netlify (netlify.toml)
 ```
 
-- **Hugo-versie:** `HUGO_VERSION` in `netlify.toml` is de bron (nu 0.160.1). Lokaal dezelfde
+- **Hugo-versie:** `HUGO_VERSION` in `netlify.toml` is de bron (nu 0.173.2). Lokaal dezelfde
   versie gebruiken; het theme vereist minstens 0.146 (nieuw template-systeem).
 - Een build moet slagen zonder nieuwe waarschuwingen. De enige gekende waarschuwing is
   `found no layout file for "notes" for kind "home"` (komt van de `notes`-output in `hugo.toml`).
@@ -36,26 +36,27 @@ hugo --gc --minify     # zelfde commando als Netlify (netlify.toml)
 ## Theme en overrides
 
 - Submodule `themes/hugo-theme-anubis2` wijst naar het **officiële**
-  `github.com/hugo-theme-anubis2/hugo-theme-anubis2`, vastgezet op een release-tag (nu `v1.8.0`).
+  `github.com/hugo-theme-anubis2/hugo-theme-anubis2`, vastgezet op een release-tag (nu `v1.11.1`).
   De vroegere fork `stefanbckn/hugo-theme-anubis2` is gearchiveerd — niet meer gebruiken.
 - **Nooit bestanden in `themes/` aanpassen.** Alle aanpassingen gaan via `layouts/` in de blog,
   in de nieuwe paden (`_partials/`, `_markup/`, `_shortcodes/`, `page.html`, `term.html`).
   Geen oude `partials/`, `shortcodes/` of `_default/` meer aanmaken.
+- Eerst zonder kopie: theme-opties in `params.anubis2` (`logo`, `enableHeadingAnchors`,
+  `customCSS`) en de hooks in `_partials/extend/`.
+  - `assets/images/logo.svg` — logo (optie 2c, `b▪ck▪n`); letters `currentColor`, blokjes
+    `--link-color`. Paden uit DejaVu Sans Mono Bold (vrije licentie; Menlo mag niet). Favicons in
+    `static/`; `icon-512.png` is ook de `u-logo` in de h-card.
+  - `assets/css/custom.css` — logohoogte en compactere header op mobiel.
+  - `_partials/extend/head.html` — SimpleAnalytics (`params.SimpleAnalytics.enabled`).
+  - `_partials/extend/footer.html` — h-card, SimpleAnalytics-badge en IndieWeb Webring.
 - Eigen overrides en waarom ze bestaan:
-  - `_partials/head/head.html` — `author.name`, copyright, h-card (`head/hcard.html`),
-    SimpleAnalytics (`params.SimpleAnalytics.enabled`).
-  - `_partials/head/site-title.html` — logo (optie 2c, `b▪ck▪n`) als inline SVG i.p.v. de
-    tekst-sitetitel; letters `currentColor`, blokjes `--link-color`. Paden uit DejaVu Sans Mono
-    Bold (vrije licentie; Menlo mag niet). Favicons in `static/` (`favicon.svg/.ico`,
-    `apple-touch-icon.png`, `icon-192/512.png`); `icon-512.png` is ook de `u-logo` in de h-card.
   - `_partials/head/favicons.html` — SVG-favicon en `apple-touch-icon`.
-  - `_partials/footer.html` — SimpleAnalytics-badge en IndieWeb Webring.
-  - `_partials/post-info.html` — `author.name` en `p-category` (microformats).
+  - `_partials/post-info.html` — `p-category` (microformats).
   - `page.html` — klasse `post-card`.
   - `term.html` — paginering op tag-/categoriepagina's en notes via `note-summary.html`.
   - `rss.xml` — hoofdfeed bevat notes naast de `mainSections`.
-  - `_markup/render-heading.html` — tussentitels zonder `##`.
   - `_markup/render-link.html` — links in content zonder `noreferrer` (enkel `rel="noopener"`).
+  - `_markup/render-image.html` — afbeeldingen met absolute URL.
   - `robots.txt` — met Sitemap-regel.
   - `notes/` — eigen list, single en feed voor notes.
 - Een override is een kopie van een theme-bestand. Bij een theme-update eerst per override
@@ -76,8 +77,6 @@ hugo --gc --minify     # zelfde commando als Netlify (netlify.toml)
   stuurt met een 301 door naar `https://bckn.be/`. Canonicals, sitemap en feeds moeten naar
   `https://bckn.be/` wijzen.
 - `enableRobotsTXT = true`; buiten productie geeft `robots.txt` `Disallow: /`.
-- Gekend en bewust nog niet aangepakt: canonical van gepagineerde pagina's (`/page/N/`) wijst
-  naar pagina 1.
 - Interface-teksten van het theme (bv. "to old posts") blijven in het Engels — bewuste keuze.
 
 ## Git en releases
