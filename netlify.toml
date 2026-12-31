@@ -1,5 +1,5 @@
 [build.environment]
-HUGO_VERSION = "0.160.1"
+HUGO_VERSION = "0.173.2"
 
 [build]
 publish = "public"
