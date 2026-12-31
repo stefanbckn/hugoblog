@@ -1,4 +1,4 @@
-{{ if not (or .Params.private (eq .Kind "404")) }}
+{{ if not (or .IsHome .Params.private (eq .Kind "404")) }}
     {{ partial "head/hcard.html" . }}
 {{ end }}
 
