@@ -1,3 +1,9 @@
+{{- /* h-card op elke pagina, vóór de rest: een parser schuift ze naar het begin van de body,
+       zodat ze wint van de auteurs-h-cards van de posts. */}}
+{{ if not .Params.private }}
+    {{ partial "head/hcard.html" . }}
+{{ end }}
+
 {{ if and hugo.IsProduction site.Params.SimpleAnalytics.enabled }}
     {{ partial "head/simple_analytics.html" . }}
 {{ end }}

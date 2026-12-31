@@ -1,7 +1,0 @@
-{{- /* Compacte, representatieve h-card: u-url + u-uid naar de homepage, zodat parsers
-       deze verkiezen boven de auteurs-h-cards van de posts. */ -}}
-<div class="h-card" style="display: none;">
-    <a class="p-name u-url u-uid" href="{{ site.BaseURL }}">{{ site.Params.author.name }}</a>
-    <img class="u-photo" src="/img/stefan.jpeg" alt="{{ site.Params.author.name }}" loading="lazy">
-    <p class="p-note">Senior PAM Architect en keeperstrainer.</p>
-</div>
