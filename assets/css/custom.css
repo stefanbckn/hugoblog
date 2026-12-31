@@ -1,0 +1,3 @@
+/* Logo even hoog als voorheen; het theme-standaard (1.75rem) duwt de iconen op mobiel buiten beeld. */
+:root { --site-logo-height: 22px; }
+@media (max-width: 420px) { .header-top-left { gap: 4px; } }

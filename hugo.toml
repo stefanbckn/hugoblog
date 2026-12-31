@@ -21,6 +21,9 @@ anubis2.socialIcons = [
 	{ id = "bluesky", url = "https://bsky.app/profile/stefanbckn.bsky.social" }
 ]
 anubis2.readNextPosts = 1
+anubis2.logo = "images/logo.svg"
+anubis2.enableHeadingAnchors = false
+anubis2.customCSS = ["css/custom.css"]
 
 [[menu.main]]
 identifier = "home"
